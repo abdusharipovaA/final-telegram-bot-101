@@ -9,7 +9,7 @@
     "dev": "nodemon index.js"
   },
   "repository": {
-    "type": "git",
+    "type": "module",
     "url": "git+https://github.com/abdusharipovaA/final-telegram-bot-101.git"
   },
   "keywords": [],
